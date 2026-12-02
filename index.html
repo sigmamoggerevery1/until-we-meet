@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Until We Meet</title>
+<meta name="theme-color" content="#14071f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Marck+Script&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💗</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow" id="eyebrow">counting every second</p>
+    <h1 id="headline">Until I'm holding you</h1>
+    <div class="countdown" id="countdown">
+      <div><span id="cd-d">00</span><small>days</small></div>
+      <div><span id="cd-h">00</span><small>hours</small></div>
+      <div><span id="cd-m">00</span><small>min</small></div>
+      <div><span id="cd-s">00</span><small>sec</small></div>
+    </div>
+    <div class="journey">
+      <div class="track"><div class="fill" id="fill"></div><div class="dot" id="dot">💗</div></div>
+      <div class="ends"><span id="startLabel">Dec 2</span><span id="endLabel">Dec 12 · 21:00</span></div>
+    </div>
+  </header>
+
+  <section>
+    <h2 class="section-title">A little gift every day</h2>
+    <p class="section-sub" id="sub">A new one appears every midnight. No peeking 🙈</p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="wallet" class="wallet" hidden>
+    <h2 class="section-title">Your coupons 🎟️</h2>
+    <p class="section-sub">Redeemable in person, starting December 12</p>
+    <div id="coupons"></div>
+  </section>
+
+  <footer class="foot" id="foot">made with love, just for you</footer>
+</main>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="sheet" role="dialog" aria-modal="true">
+    <button class="close" id="close" aria-label="Close">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div class="gate" id="gate" hidden>
+  <form class="gate-card" id="gateForm">
+    <div class="gate-heart">💌</div>
+    <h2>This is just for you</h2>
+    <p class="gate-hint" id="gateHint"></p>
+    <input id="gateInput" autocomplete="off" autocapitalize="off" placeholder="our secret code">
+    <button type="submit" class="btn">Let me in</button>
+    <p class="gate-err" id="gateErr"></p>
+  </form>
+</div>
+
+<div class="toast" id="toast"></div>
+<div class="preview-banner" id="previewBanner" hidden>Preview mode: everything is unlocked. She won't see this banner.</div>
+
+<script src="gifts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
